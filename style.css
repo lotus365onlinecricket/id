@@ -2079,3 +2079,736 @@ header {
     );
     overflow: hidden;
 }
+
+/* ==========================================
+   LOTUS365 - COMPLETE RESPONSIVE CSS
+   HTML content, headings and text unchanged
+========================================== */
+
+/* GLOBAL RESPONSIVE FIX */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: clip;
+}
+
+body {
+    width: 100%;
+    overflow-x: clip;
+}
+
+img,
+video {
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+/* ==========================================
+   LARGE LAPTOP / SMALL DESKTOP
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .main {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .hero-content {
+        width: 70%;
+        margin-left: 2%;
+    }
+
+    .about-hero {
+        padding-left: 25%;
+        padding-right: 25%;
+    }
+
+    .why-grid {
+        column-gap: 25px;
+    }
+
+    .why-card {
+        padding: 25px 20px;
+        gap: 15px;
+    }
+
+    .celebs-layout {
+        gap: 35px;
+    }
+
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1024px) {
+
+    /* HEADER */
+
+    .site-header {
+        padding: 12px 3%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+    /* HERO */
+
+    .main {
+        min-height: 600px;
+        padding: 60px 4%;
+    }
+
+    .hero-content {
+        width: 70%;
+        margin-left: 0;
+    }
+
+    .welcome {
+        font-size: clamp(40px, 5vw, 58px);
+    }
+
+    .hero-img-left {
+        width: 180px;
+    }
+
+    .hero-img-right {
+        width: 43%;
+        max-height: 450px;
+    }
+
+    /* ABOUT */
+
+    .about-hero {
+        min-height: 600px;
+        padding: 60px 22%;
+    }
+
+    .about-content h2 {
+        font-size: 36px;
+    }
+
+    .about-left-img {
+        width: 25%;
+        margin-bottom: 0;
+    }
+
+    .about-right-img {
+        width: 23%;
+    }
+
+    /* HOW IT WORKS */
+
+    .steps-wrapper {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 45px 20px;
+    }
+
+    .step-arrow {
+        display: none;
+    }
+
+    .step-card {
+        width: 100%;
+    }
+
+    /* WHY LOTUS365 */
+
+    .why-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .why-card {
+        min-height: 250px;
+    }
+
+    /* CELEBS */
+
+    .celebs-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .celebs-heading {
+        text-align: center;
+    }
+
+    .celebs-heading h2 {
+        font-size: 65px;
+    }
+
+    /* CONTACT */
+
+    .contact-section {
+        min-height: auto;
+        padding: 45px 25px 65px;
+    }
+
+    .contact-whatsapp-heading {
+        font-size: 42px;
+    }
+
+    /* ONLINE CRICKET ID */
+
+    .onlinecricketid,
+    .trusted {
+        min-height: auto;
+        padding: 35px 25px;
+    }
+
+    .onlinecricketid img,
+    .trusted img {
+        max-width: 35%;
+        height: auto;
+    }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+
+    .site-header {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 12px 15px;
+    }
+
+    .site-header > div:nth-child(2) {
+        order: -1;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .site-header > .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px 18px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    /* HERO SECTION */
+
+    .main {
+        min-height: 680px;
+        padding: 55px 20px 270px;
+        align-items: flex-start;
+    }
+
+    .hero-content {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+    }
+
+    .India {
+        font-size: 15px;
+        padding: 7px 18px;
+        margin-bottom: 20px;
+    }
+
+    .welcome {
+        font-size: clamp(32px, 8vw, 42px);
+        line-height: 1.2;
+        letter-spacing: -1px;
+    }
+
+    .paragraph {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .mssg {
+        padding: 13px 25px;
+        font-size: 16px;
+    }
+
+    .hero-img-left {
+        width: 115px;
+        max-height: 220px;
+        left: 0;
+        bottom: 0;
+    }
+
+    .hero-img-right {
+        width: 65%;
+        max-height: 250px;
+        right: 0;
+        bottom: 0;
+    }
+
+    /* ABOUT SECTION */
+
+    .about-hero {
+        min-height: 700px;
+        padding: 45px 20px 240px;
+        align-items: flex-start;
+    }
+
+    .about-content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .about-content h2 {
+        font-size: 32px;
+    }
+
+    .about-content h3 {
+        font-size: 23px;
+    }
+
+    .about-content p {
+        font-size: 16px;
+    }
+
+    .about-left-img {
+        width: 42%;
+        max-height: 230px;
+        left: 0;
+        bottom: 0;
+        margin-bottom: 0;
+    }
+
+    .about-right-img {
+        width: 42%;
+        max-height: 230px;
+        right: 0;
+        bottom: 0;
+    }
+
+    .demo-btn {
+        font-size: 16px;
+        padding: 13px 22px;
+    }
+
+    /* HOW IT WORKS */
+
+    .how-section {
+        min-height: auto;
+        padding: 55px 20px;
+    }
+
+    .how-heading {
+        font-size: 36px;
+        margin-bottom: 45px;
+    }
+
+    .steps-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 35px;
+    }
+
+    .step-card {
+        width: 100%;
+    }
+
+    .step-circle {
+        width: 135px;
+        height: 135px;
+    }
+
+    .step-label {
+        font-size: 18px;
+    }
+
+    .step-number {
+        font-size: 60px;
+    }
+
+    .step-card p {
+        font-size: 16px;
+        margin-top: 15px;
+    }
+
+    .step-arrow {
+        display: none;
+    }
+
+    /* CELEBS SECTION */
+
+    .celebs-section {
+        min-height: auto;
+        padding: 55px 18px;
+    }
+
+    .celebs-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .celebs-heading h2 {
+        font-size: 48px;
+        letter-spacing: -1px;
+    }
+
+    .celebs-track {
+        gap: 15px;
+    }
+
+    .celebs-card {
+        flex: 0 0 220px;
+        width: 220px;
+        border-radius: 15px;
+    }
+
+    .celebs-arrows {
+        margin-top: 20px;
+        gap: 25px;
+    }
+
+    .celebs-arrows button {
+        font-size: 23px;
+    }
+
+    /* WHY LOTUS365 */
+
+    .why-section {
+        padding: 45px 18px 60px;
+    }
+
+    .why-heading {
+        font-size: 36px;
+        margin-bottom: 35px;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .why-card {
+        min-height: auto;
+        padding: 25px 20px;
+        gap: 18px;
+    }
+
+    .why-icon {
+        flex: 0 0 55px;
+        width: 55px;
+        font-size: 40px;
+    }
+
+    .why-content h3 {
+        font-size: 19px;
+        margin-bottom: 12px;
+    }
+
+    .why-content p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    /* CONTACT */
+
+    .contact-section {
+        min-height: auto;
+        padding: 40px 18px 55px;
+    }
+
+    .contact-heading {
+        font-size: 38px;
+        margin-bottom: 30px;
+    }
+
+    .contact-main-text {
+        font-size: 21px;
+    }
+
+    .contact-sub-text {
+        font-size: 18px;
+        margin-bottom: 30px;
+    }
+
+    .contact-description {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .contact-whatsapp-heading {
+        font-size: 30px;
+        margin-bottom: 20px;
+    }
+
+    .contact-button {
+        font-size: 19px;
+        padding: 15px 25px;
+        max-width: 100%;
+    }
+
+    /* ONLINE CRICKET ID */
+
+    .onlinecricketid,
+    .trusted {
+        min-height: auto;
+        padding: 30px 18px;
+    }
+
+    .cricketid {
+        display: block;
+        width: fit-content;
+        max-width: 100%;
+        margin: 10px auto 25px;
+        padding: 10px 15px;
+        font-size: 24px;
+        font-weight: 500;
+        text-align: center;
+    }
+
+    .onlinecricketid img,
+    .trusted img {
+        float: none !important;
+        display: block;
+        width: 75% !important;
+        max-width: 350px;
+        height: auto !important;
+        margin: 15px auto;
+    }
+
+    .onlinecricketid h3,
+    .trusted h3 {
+        font-size: 16px;
+        line-height: 1.7;
+        margin: 15px 0 !important;
+        padding-top: 10px !important;
+        text-align: left;
+        overflow-wrap: anywhere;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 35px 20px 20px !important;
+    }
+
+    footer > div {
+        gap: 25px !important;
+    }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .site-header {
+        padding: 10px;
+    }
+
+    .site-header > .nav-links {
+        gap: 9px 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .main {
+        min-height: 650px;
+        padding: 45px 15px 250px;
+    }
+
+    .welcome {
+        font-size: 33px;
+    }
+
+    .paragraph {
+        font-size: 14px;
+    }
+
+    .hero-img-left {
+        width: 100px;
+        max-height: 190px;
+    }
+
+    .hero-img-right {
+        width: 62%;
+        max-height: 220px;
+    }
+
+    .about-hero {
+        min-height: 680px;
+        padding: 40px 15px 210px;
+    }
+
+    .about-content h2 {
+        font-size: 28px;
+    }
+
+    .about-content h3 {
+        font-size: 20px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+    }
+
+    .about-left-img,
+    .about-right-img {
+        width: 43%;
+        max-height: 200px;
+    }
+
+    .how-heading {
+        font-size: 32px;
+    }
+
+    .celebs-heading h2 {
+        font-size: 43px;
+    }
+
+    .celebs-card {
+        flex-basis: 205px;
+        width: 205px;
+    }
+
+    .why-heading {
+        font-size: 32px;
+    }
+
+    .why-card {
+        padding: 22px 15px;
+        gap: 12px;
+    }
+
+    .why-icon {
+        flex-basis: 45px;
+        width: 45px;
+        font-size: 34px;
+    }
+
+    .why-content h3 {
+        font-size: 17px;
+    }
+
+    .why-content p {
+        font-size: 15px;
+    }
+
+    .contact-heading {
+        font-size: 34px;
+    }
+
+    .contact-whatsapp-heading {
+        font-size: 26px;
+    }
+
+    .contact-button {
+        font-size: 16px;
+        padding: 13px 18px;
+    }
+
+    .cricketid {
+        font-size: 21px;
+    }
+
+    .onlinecricketid h3,
+    .trusted h3 {
+        font-size: 15px;
+    }
+
+}
+
+/* ==========================================
+   EXTRA SMALL MOBILE
+========================================== */
+
+@media (max-width: 360px) {
+
+    .nav-links {
+        gap: 8px 10px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .welcome {
+        font-size: 30px;
+    }
+
+    .hero-img-left {
+        width: 85px;
+    }
+
+    .hero-img-right {
+        width: 60%;
+    }
+
+    .celebs-card {
+        flex-basis: 190px;
+        width: 190px;
+    }
+
+    .why-card {
+        padding: 18px 12px;
+    }
+
+    .why-icon {
+        flex-basis: 38px;
+        width: 38px;
+        font-size: 30px;
+    }
+
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
